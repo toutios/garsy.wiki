@@ -5,3 +5,8 @@ To generate the ClusterNode tree that the new version that the synthesis program
 `python3 Driver.py`
 
 in the forward_map folder.
+
+
+***
+
+In addition to the pseudocode in the paper submission, which explains how the cluster generation works, here's a [link](https://github.com/toutios/garsy/blob/main/Misc_References/Cluster_Gen_Pseudocode.txt) to a 'plain english' explanation of how it works.
