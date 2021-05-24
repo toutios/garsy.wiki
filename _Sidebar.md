@@ -1,0 +1,1 @@
+[InterSpeech 2021 Synthesis Submission](https://github.com/toutios/garsy/blob/main/INTERSPEECH_2021_Synthesis.pdf)
